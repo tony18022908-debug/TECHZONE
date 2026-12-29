@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TECHZONE - Tin tức, đánh giá và kiến thức công nghệ.">
+  <title>TECHZONE | Khám phá công nghệ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="#home" aria-label="TECHZONE trang chủ"><span class="logo-mark">T</span>TECH<span>ZONE</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a class="active" href="#home">Trang chủ</a>
+        <a href="#reviews">Đánh giá</a>
+        <a href="#news">Tin công nghệ</a>
+        <a href="#about">Giới thiệu</a>
+      </nav>
+      <a class="header-cta" href="#reviews">Khám phá <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="live-dot"></span> THE WORLD OF TECHNOLOGY</div>
+          <h1>Công nghệ mới.<br><span>Góc nhìn mới.</span></h1>
+          <p>Khám phá thế giới công nghệ qua những bài đánh giá, phân tích và tin tức được chọn lọc dành cho bạn.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#reviews">Xem đánh giá <span>→</span></a>
+            <a class="text-link" href="#news">Đọc tin mới <span>↗</span></a>
+          </div>
+          <div class="hero-note"><span class="note-line"></span> CẬP NHẬT KIẾN THỨC MỖI NGÀY</div>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+          <div class="hero-device">
+            <div class="device-camera"></div>
+            <div class="device-screen">
+              <div class="screen-label">TECHZONE / 001</div>
+              <div class="screen-symbol">T<span>.</span></div>
+              <div class="screen-caption">FUTURE<br>IS NOW</div>
+            </div>
+          </div>
+          <div class="float-card float-top"><span class="float-icon">✦</span><div><b>Explore</b><small>New technology</small></div></div>
+          <div class="float-card float-bottom"><span class="signal">●</span><div><b>Stay curious</b><small>Stay up to date</small></div></div>
+          <div class="visual-index">01 <span>/</span> 04</div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>SMARTER TECH. BETTER CHOICES.</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="section container" id="reviews">
+      <div class="section-heading">
+        <div><div class="eyebrow">GÓC ĐÁNH GIÁ</div><h2>Khám phá <span>thiết bị nổi bật</span></h2></div>
+        <a class="view-all" href="#news">Xem thêm bài viết <span>↗</span></a>
+      </div>
+      <div class="filter-row" role="group" aria-label="Lọc danh mục bài đánh giá">
+        <button class="filter-btn active" data-filter="all">Tất cả</button>
+        <button class="filter-btn" data-filter="phone">Điện thoại</button>
+        <button class="filter-btn" data-filter="laptop">Laptop</button>
+        <button class="filter-btn" data-filter="audio">Âm thanh</button>
+        <button class="filter-btn" data-filter="accessory">Phụ kiện</button>
+      </div>
+      <div class="review-grid" id="reviewGrid">
+        <article class="review-card" data-category="phone">
+          <div class="product-art art-phone"><div class="phone-render"><div class="phone-cam"></div><div class="phone-shine"></div></div><span class="art-tag">SMARTPHONE</span></div>
+          <div class="card-content"><div class="card-meta"><span>ĐIỆN THOẠI</span><span>6 PHÚT ĐỌC</span></div><h3>Điện thoại flagship: Những điều cần cân nhắc trước khi mua</h3><p>Hiệu năng, camera và trải nghiệm sử dụng — đâu là yếu tố đáng quan tâm?</p><a href="#news" class="card-link">Đọc bài viết <span>↗</span></a></div>
+        </article>
+        <article class="review-card" data-category="laptop">
+          <div class="product-art art-laptop"><div class="laptop-render"><div class="laptop-screen"><span>TECH<br>ZONE.</span></div><div class="laptop-base"></div></div><span class="art-tag">LAPTOP</span></div>
+          <div class="card-content"><div class="card-meta"><span>MÁY TÍNH</span><span>8 PHÚT ĐỌC</span></div><h3>Laptop cho học tập và sáng tạo: Chọn cấu hình thế nào?</h3><p>CPU, RAM, màn hình và thời lượng pin: những thông số bạn nên hiểu.</p><a href="#news" class="card-link">Đọc bài viết <span>↗</span></a></div>
+        </article>
+        <article class="review-card" data-category="audio">
+          <div class="product-art art-audio"><div class="headphone-render"><div class="ear ear-left"></div><div class="headband"></div><div class="ear ear-right"></div></div><span class="art-tag">AUDIO</span></div>
+          <div class="card-content"><div class="card-meta"><span>ÂM THANH</span><span>5 PHÚT ĐỌC</span></div><h3>Tai nghe không dây: Chất âm hay cần những tiêu chí nào?</h3><p>Tìm hiểu chống ồn, codec, độ trễ và sự thoải mái khi sử dụng.</p><a href="#news" class="card-link">Đọc bài viết <span>↗</span></a></div>
+        </article>
+        <article class="review-card" data-category="accessory">
+          <div class="product-art art-watch"><div class="watch-render"><div class="watch-face">10:09</div></div><span class="art-tag">WEARABLE</span></div>
+          <div class="card-content"><div class="card-meta"><span>PHỤ KIỆN</span><span>4 PHÚT ĐỌC</span></div><h3>Đồng hồ thông minh có thực sự cần thiết?</h3><p>Khám phá các tính năng tiện ích và giới hạn của thiết bị đeo.</p><a href="#news" class="card-link">Đọc bài viết <span>↗</span></a></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>Chưa có bài viết trong danh mục này.</p>
+    </section>
+
+    <section class="feature-section" id="news">
+      <div class="container feature-grid">
+        <div class="feature-visual">
+          <div class="chip-pattern"><span>TECH</span><b>∞</b><small>INNOVATION<br>STARTS HERE</small></div>
+          <div class="feature-stamp">INSIGHT<br><span>2026</span></div>
+        </div>
+        <div class="feature-copy">
+          <div class="eyebrow">TECHNOLOGY INSIGHT</div>
+          <h2>Không chỉ cập nhật.<br><span>Còn phải hiểu.</span></h2>
+          <p>TECHZONE hướng đến việc giúp bạn hiểu rõ hơn về công nghệ. Từ những khái niệm cơ bản đến xu hướng mới, mỗi nội dung đều được trình bày dễ tiếp cận và tập trung vào giá trị thực tế.</p>
+          <a class="btn btn-outline" href="#about">Tìm hiểu TECHZONE <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container latest-section">
+      <div class="section-heading">
+        <div><div class="eyebrow">ĐỌC VÀ KHÁM PHÁ</div><h2>Chủ đề <span>đáng chú ý</span></h2></div>
+      </div>
+      <div class="topic-grid">
+        <a class="topic-card" href="#reviews"><span class="topic-number">01</span><span class="topic-icon">▣</span><h3>Thiết bị di động</h3><p>Điện thoại, máy tính bảng và công nghệ màn hình.</p><span class="topic-arrow">↗</span></a>
+        <a class="topic-card" href="#reviews"><span class="topic-number">02</span><span class="topic-icon">⌘</span><h3>Máy tính & Gaming</h3><p>Laptop, PC, linh kiện và trải nghiệm chơi game.</p><span class="topic-arrow">↗</span></a>
+        <a class="topic-card" href="#reviews"><span class="topic-number">03</span><span class="topic-icon">◉</span><h3>AI & Xu hướng</h3><p>Trí tuệ nhân tạo và những đổi mới công nghệ.</p><span class="topic-arrow">↗</span></a>
+      </div>
+    </section>
+
+    <section class="about-strip" id="about"><div class="container about-inner"><div><div class="eyebrow">ABOUT TECHZONE</div><h2>Khơi nguồn tò mò.<br><span>Kết nối tương lai.</span></h2></div><p>Chúng tôi tin rằng công nghệ không chỉ là những thiết bị mới, mà còn là cách chúng ta học hỏi, sáng tạo và kết nối với thế giới.</p></div></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main"><a class="logo" href="#home"><span class="logo-mark">T</span>TECH<span>ZONE</span></a><p>Khám phá công nghệ theo cách của bạn.</p><a href="#home" class="back-top">LÊN ĐẦU TRANG ↑</a></div>
+    <div class="container footer-bottom"><span>© 2026 TECHZONE. DEMO WEBSITE.</span><span>DESIGNED FOR THE CURIOUS.</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
